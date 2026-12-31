@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year Bby! 💜</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- FLOWER BOUQUET BUTTON -->
+
+<div class="bouquet-button" onclick="showBouquet()">
+
+    💐
+
+</div>
+
+
+<!-- POPUP BOUQUET -->
+
+<div class="bouquet-popup" id="bouquetPopup">
+
+               <button class="close-bouquet" onclick="closeBouquet()">×</button>
+
+    &nbsp;&nbsp;&nbsp;&nbsp;🌷🌸🌷🌸<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌸🌷🌸🌷🌸<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Λ🌷🌸🌷🌸🌷<br>
+( ˘ ᵕ ˘🌷🌸🌷<br>
+ヽ&nbsp;&nbsp;つ＼&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;UU&nbsp;&nbsp;&nbsp;/ 🎀 \ <br>
+<br>
+        low budget na bouquet hehe, mwaa!! <br>
+
+    </div>
+
+    <h2>
+        A Special Bouquet For You 💜
+    </h2>
+
+    <p>
+        May your year be filled with happiness,
+        love, and beautiful moments ✨
+    </p>
+
+
+    <button onclick="hideBouquet()">
+        ✕
+    </button>
+
+</div>
+    <!-- CHRISTMAS TREE -->
+
+<div class="christmas-tree">
+
+    <div class="star">⭐</div>
+
+    <div class="tree-layer layer1"></div>
+    <div class="tree-layer layer2"></div>
+    <div class="tree-layer layer3"></div>
+
+    <div class="tree-trunk"></div>
+
+    <div class="ornament o1"></div>
+    <div class="ornament o2"></div>
+    <div class="ornament o3"></div>
+
+</div>
+<!-- PASSWORD SCREEN -->
+
+<div class="password-screen" id="passwordScreen">
+
+    <div class="password-box">
+
+        <h2>Letter</h2>
+
+        <p>
+            Enter the password to open 💜
+        </p>
+
+        <input 
+        type="password" 
+        id="passwordInput"
+        placeholder="Enter password">
+
+
+        <button onclick="checkPassword()">
+            Enter ✨
+        </button>
+
+
+        <p id="errorMessage"></p>
+
+    </div>
+
+</div>
+    <!-- Fireworks Canvas -->
+     <div id="shooting-star"></div>
+
+     <div id="starHint">
+    🌠 If you see a shooting star, click it and make a wish bby! ✨
+</div>
+
+     <div id="wishMessage">
+    May all your wishes come true this New Year bby! ✨
+</div>
+
+<div id="starHint">
+    🌠 If you see a shooting star, click it and make a wish! ✨
+</div>
+
+    <canvas id="fireworks"></canvas>
+
+<!-- RANDOM TWINKLING STARS -->
+
+<div class="stars">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+    <!-- Background Music -->
+    <!-- YouTube Music -->
+<iframe 
+    id="youtubeMusic"
+    width="0"
+    height="0"
+    src="src="https://www.youtube.com/embed/lwlkGfTS5Q8?enablejsapi=1&autoplay=1&loop=1&playlist=lwlkGfTS5Q8"
+    frameborder="0">
+</iframe>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <h1>
+             Happy New Year 
+        </h1>
+
+        <p class="subtitle">
+            A new year, a new chapter 💜
+        </p>
+
+        <div class="countdown">
+
+    <div>
+        <span id="days">00</span>
+        <small>Days</small>
+    </div>
+
+    <div>
+        <span id="hours">00</span>
+        <small>Hours</small>
+    </div>
+
+    <div>
+        <span id="minutes">00</span>
+        <small>Minutes</small>
+    </div>
+
+    <div>
+        <span id="seconds">00</span>
+        <small>Seconds</small>
+    </div>
+
+</div>
+
+
+        <!-- Letter -->
+        <div class="envelope" onclick="openLetter()">
+
+            <div class="flap"></div>
+
+            <div class="letter">
+
+                <h2>
+                A Letter For You Bby 
+                </h2>
+
+                <p>
+                    Click to open...
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Hidden Message -->
+        <div class="message" id="message">
+
+    <button class="close-btn" onclick="closeLetter()">✕</button>
+
+    <h2>
+        Happy New Year Bby! 💜
+    </h2>
+
+            <p>
+                Happy New Year bby! Thank you for being part of my journey this year. 
+                Every laugh, memory, and moment we've shared means more to me than you know.
+                <br><br>
+                    We met in September, and I never imagined that just a few months could mean so much. 
+                    Thank you for making the end of this year brighter with your kindness, laughter, and all the little moments we've shared.
+
+                <br><br>
+                 As we welcome a new year, I just want you to know how grateful I am that our paths crossed. 
+                 I hope this year brings us more memories, more smiles, and more reasons to stay by each other's side.
+
+                 <br><br>
+                  Happy New Year. Thank you for being one of the best parts of my year. 
+                  Here's to us and everything that awaits in the year ahead. 
+
+                  <br><br>
+                   Happy New Year, Bby! 
+            </p>
+
+            <p class="heart">
+                ❤️
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
